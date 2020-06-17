@@ -5,3 +5,5 @@
 [项目框架——消息分发系统【MessageManager】](https://blog.csdn.net/zixue19911216/article/details/106782432)
 
 [项目框架——资源加载【ResObjectManager】](https://blog.csdn.net/zixue19911216/article/details/106782461)
+
+[项目框架——配置文件管理【ConfigurationManager】](https://blog.csdn.net/zixue19911216/article/details/106803373)

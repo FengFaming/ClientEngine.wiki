@@ -13,3 +13,5 @@
 [项目框架——控制台输出日志【SystemDebugManager】](https://blog.csdn.net/zixue19911216/article/details/106804127)
 
 [项目框架——显示fps【GameShowFPS】](https://blog.csdn.net/zixue19911216/article/details/106804207)
+
+[项目框架——项目时间管理【GameTimeManager】](https://blog.csdn.net/zixue19911216/article/details/106804332)

@@ -11,3 +11,5 @@
 [项目框架——反射【ReflexManager】](https://blog.csdn.net/zixue19911216/article/details/106803775)
 
 [项目框架——控制台输出日志【SystemDebugManager】](https://blog.csdn.net/zixue19911216/article/details/106804127)
+
+[项目框架——显示fps【GameShowFPS】](https://blog.csdn.net/zixue19911216/article/details/106804207)

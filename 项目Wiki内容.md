@@ -17,3 +17,5 @@
 [项目框架——项目时间管理【GameTimeManager】](https://blog.csdn.net/zixue19911216/article/details/106804332)
 
 [项目框架——Lua管理器【LuaManager】](https://blog.csdn.net/zixue19911216/article/details/106806511)
+
+[项目框架——场景管理器【GameSceneManager】](https://blog.csdn.net/zixue19911216/article/details/107005273)

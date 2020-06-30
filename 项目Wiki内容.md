@@ -19,3 +19,5 @@
 [项目框架——Lua管理器【LuaManager】](https://blog.csdn.net/zixue19911216/article/details/106806511)
 
 [项目框架——场景管理器【GameSceneManager】](https://blog.csdn.net/zixue19911216/article/details/107005273)
+
+[项目框架——UI管理器【UIManager】](https://blog.csdn.net/zixue19911216/article/details/107044169)

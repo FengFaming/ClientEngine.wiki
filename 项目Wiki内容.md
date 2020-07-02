@@ -21,3 +21,5 @@
 [项目框架——场景管理器【GameSceneManager】](https://blog.csdn.net/zixue19911216/article/details/107005273)
 
 [项目框架——UI管理器【UIManager】](https://blog.csdn.net/zixue19911216/article/details/107044169)
+
+[框架使用流程和一些注意细节](https://blog.csdn.net/zixue19911216/article/details/107079440)

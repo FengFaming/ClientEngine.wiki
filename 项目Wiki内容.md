@@ -25,3 +25,5 @@
 [项目框架——网络框架【GameNetManager】](https://blog.csdn.net/zixue19911216/article/details/107488330)
 
 [框架使用流程和一些注意细节](https://blog.csdn.net/zixue19911216/article/details/107079440)
+
+[GitHub/ClientEngine项目使用](https://blog.csdn.net/zixue19911216/article/details/107665695)
